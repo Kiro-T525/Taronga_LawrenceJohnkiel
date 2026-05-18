@@ -1,0 +1,67 @@
+JAVASCRPT
+
+const loginForm = document.gentElementByld ('loginForm');
+const usernameInput = document.getElementByld ('username');
+const passwordInput = document.getElementByld ('password');
+const toggleCheckbox = document.getElementsByld ('togglePassword')
+
+const userError = document.getElementsByld ('userError');
+const passError = document.getElemetsByld ('passError');
+const successMsg = document.getElemetsByld ('successMsg');
+
+toggleCheckbox.addEventListener('change', function)
+{
+	if(this.checked) {
+	passwordInput.type = 'text'
+	} else {
+	passwordInput.type = 'password';
+}
+
+}};
+
+
+loginForm.addEventListener('submit',function(event) {
+	
+	event.preventDefault();
+
+	let isValid = true;
+
+	resetValidation();
+
+	
+if (usernameInput.value.trim() === "") {
+	showError(usernameInput, userError);
+	isValid = false;
+}
+
+if (passwordInput.value.trim() === "") {
+	showError(passwordInput, passError);
+	isValid = false;
+)
+
+if (isValid) {
+	successMsg.style.display = "block";
+	console.log("System Login: Success");
+}
+}};
+
+function showError(inputEl, errorEl) {
+ 	usernameInput.classList.remove('input-error');
+	passwordInput.classList.remove('input-error');
+	userError.style.display = 'none';
+	passError.style.display = 'none';
+	successMsg.style.display = 'none';
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

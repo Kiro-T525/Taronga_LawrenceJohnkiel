@@ -1,0 +1,122 @@
+CSS 
+
+*{
+
+	box-sizing; boarder-box;
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+	}
+
+body {
+	background-color: 
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh
+	}
+
+.login-container {
+	background: 
+	width: 100%
+	max-width: 400px
+	padding: 40px
+	boarder-radius: 12px
+	box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+	}
+
+h2{
+	color:
+	text-align: center
+	margin-bottom: 8px;
+
+}
+
+.instruction {
+	text-align: center;
+	color:
+	font-size:
+	margin-bottom: 30px
+}
+
+.form-group {
+	margin-bottom: 20px
+	position: relative;
+}
+
+label {
+	display: block;
+	font-size: 
+	font-weight:
+	color:
+	margin-bottom:
+}
+
+input[type="text"],
+input[type="password"] {
+	width
+	padding:
+	border:
+	border-radius:
+	font-size:
+	transition:
+}
+
+input.focus {
+	outline: none;
+	border-color:
+	box-shadow:
+}
+
+.show-password-area label {
+	width:
+	height:
+	cursor: 
+
+}
+
+buttom {
+	width:
+	padding:
+	background-color:
+	color:
+	border:
+	border-radius:
+	font-size:
+	font-weight:	
+	cursor:
+	transition:
+	margin-top:
+}
+
+button:hover {
+	background-color:
+}
+
+.error-msg {
+	color:
+	font-size:
+	margin-top:
+	display:
+}
+
+.success-banner {
+	display:
+	background-color:
+	color:
+	padding:
+	border-radius:
+	text-align:
+	margin-top:
+	border:
+}
+
+input.input-error {
+	border-color:
+
+}
+
+	
+
+
+
